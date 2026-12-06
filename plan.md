@@ -49,7 +49,8 @@ listing.html	Näyttää tulevat kurssit alkamispäivineen ja vapaine paikkoineen
 contact.html	Näyttää osoitteen, puhelinnumeron ja sähköpostin. Myöhemmin sivulle tulee ilmoittautumislomake (E3).
 
 4. Rautalankamallit kuvina
-![Etusivu](wireframes/Listing.png)
+![Etusivu puhelimella](wireframes/index-mobiili.png)
+![Kurssit puhelimella](wireframes/listing-mobiili.png)
 
 Mobiili ensin, koska suurin osa kävijöistä tulee puhelimella.
 
